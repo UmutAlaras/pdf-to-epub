@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!--
+  PDF to EPUB. MIT License, Copyright (c) 2026 Umut Alaras.
+  GENERATED FILE: edit src/ and run "node build.mjs".
+  Bundles PDF.js 6.5.438 (Apache-2.0), OpenJPEG (BSD-2-Clause) and PDFium JBIG2 (BSD-3-Clause).
+  Full license texts are at the end of this file.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; base-uri 'none'; form-action 'none'" />
+<title>PDF to EPUB converter</title>
+<style>
+/*{{style.css}}*/
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 data-i18n="heading">PDF to EPUB</h1>
+    <div class="head-right">
+      <span class="badge" data-i18n="badge"></span>
+      <select id="uiLang" aria-label="Interface language">
+        <option value="en">English</option>
+        <option value="tr">Türkçe</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <div id="dropzone" class="dropzone" tabindex="0" role="button">
+        <strong data-i18n="dropTitle"></strong>
+        <span id="dropSub"></span>
+      </div>
+      <input id="fileInput" type="file" accept=".pdf,application/pdf" />
+      <div id="progressWrap" class="progress-wrap">
+        <div class="bar-bg"><div id="barFill" class="bar-fill"></div></div>
+        <div id="statusLine" class="status-line" role="status"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="grid">
+        <label class="field"><span data-i18n="bookTitle"></span>
+          <input id="metaTitle" type="text" data-i18n-placeholder="bookTitleHint" />
+        </label>
+        <label class="field"><span data-i18n="fileName"></span>
+          <div class="filename-wrap">
+            <input id="metaFileName" type="text" data-i18n-placeholder="fileNameHint" />
+            <span class="filename-ext">.epub</span>
+          </div>
+        </label>
+        <label class="field"><span data-i18n="author"></span>
+          <input id="metaAuthor" type="text" data-i18n-placeholder="authorHint" />
+        </label>
+        <label class="field"><span data-i18n="bookLanguage"></span>
+          <select id="metaLang">
+            <option value="en">English (en)</option>
+            <option value="de">Deutsch (de)</option>
+            <option value="tr">Türkçe (tr)</option>
+          </select>
+        </label>
+      </div>
+      <div class="checks">
+        <label class="chk"><input id="optAuto" type="checkbox" /> <span data-i18n="optAuto"></span></label>
+        <label class="chk"><input id="optReflow" type="checkbox" checked /> <span data-i18n="optReflow"></span></label>
+        <label class="chk"><input id="optClean" type="checkbox" checked /> <span data-i18n="optClean"></span></label>
+        <label class="chk"><input id="optChapters" type="checkbox" checked /> <span data-i18n="optChapters"></span></label>
+        <label class="chk"><input id="optCover" type="checkbox" checked /> <span data-i18n="optCover"></span></label>
+        <label class="chk"><input id="optImageMode" type="checkbox" /> <span data-i18n="optImageMode"></span></label>
+      </div>
+    </div>
+
+    <div id="resultCard" class="card result-grid">
+      <div class="cover-box" id="coverBox"></div>
+      <div>
+        <div class="stats" id="statsLine"></div>
+        <div class="btn-row">
+          <button id="downloadBtn" type="button" class="primary" data-i18n="save"></button>
+        </div>
+        <div class="save-hint" id="saveHint"></div>
+        <div class="preview" id="previewBox"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer data-i18n="footer"></footer>
+</div>
+
+<!--{{vendor}}-->
+
+<script type="module" id="core-module">
+/*{{core.js}}*/
+</script>
+
+<script type="module" id="ui-module">
+/*{{i18n.js}}*/
+/*{{ui.js}}*/
+</script>
+
+<script type="text/plain" id="third-party-licenses">
+/*{{licenses}}*/
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "pdf-to-epub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Convert PDF books to EPUB in your browser. One HTML file, works offline.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "samples": "node tests/make-samples.mjs",
+    "test": "node --test tests/core.test.mjs tests/app.test.mjs"
+  }
+}
